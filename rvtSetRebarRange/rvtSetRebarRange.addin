@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+	<AddIn Type="Application">
+		<AddInId>97d9a482-c088-4e20-872a-248fdce5f0d3</AddInId>
+		<Name>rvtSetRebarRange</Name>
+		<Assembly>rvtSetRebarRange/rvtSetRebarRange.dll</Assembly>
+		<FullClassName>rvtSetRebarRange.rvtSetRebarRangeApp</FullClassName>
+		<VendorId>Kamentsev</VendorId>
+		<VendorDescription>BIM/Kamentsev</VendorDescription>
+		<Version>1.0</Version>
+	</AddIn>
+</RevitAddIns>
